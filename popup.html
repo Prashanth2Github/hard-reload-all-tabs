@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Hard Reload All Tabs</title>
+  <link rel="stylesheet" href="ui.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1 data-i18n="extName"></h1>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </header>
+
+  <div id="permission" class="permission" hidden role="alertdialog" aria-labelledby="permTitle" aria-describedby="permText">
+    <h2 id="permTitle" data-i18n="permTabsTitle"></h2>
+    <p id="permText" data-i18n="permTabsText"></p>
+    <div class="row">
+      <button id="permAllow" type="button" class="primary" data-i18n="permAllow"></button>
+      <button id="permCancel" type="button" data-i18n="permCancel"></button>
+    </div>
+  </div>
+
+  <main>
+    <section aria-labelledby="h-all">
+      <h2 id="h-all"><button type="button" class="toggle" aria-expanded="true" aria-controls="body-all"><span data-i18n="sectionReloadAll"></span></button></h2>
+      <div id="body-all" class="body">
+      <fieldset class="segmented">
+        <legend class="visually-hidden" data-i18n="modeLegend"></legend>
+        <label><input type="radio" name="mode" value="hard" checked><span data-i18n="modeHard"></span></label>
+        <label><input type="radio" name="mode" value="normal"><span data-i18n="modeNormal"></span></label>
+      </fieldset>
+      <button type="button" class="primary wide" data-scope="window" data-i18n="scopeWindow"></button>
+      <div class="pair">
+        <button type="button" data-scope="all" data-i18n="scopeAll"></button>
+        <button type="button" data-scope="group" id="groupButton" data-i18n="scopeGroup"></button>
+      </div>
+      <p id="groupHint" class="hint" data-i18n="groupNone" hidden></p>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-site">
+      <h2 id="h-site"><button type="button" class="toggle" aria-expanded="false" aria-controls="body-site"><span data-i18n="sectionSite"></span></button></h2>
+      <div id="body-site" class="body" hidden>
+      <button type="button" id="siteButton" class="wide" data-i18n="siteButton"></button>
+      <p id="siteHint" class="hint"></p>
+      <form id="patternForm">
+        <label for="pattern" data-i18n="patternLabel"></label>
+        <div class="row">
+          <input id="pattern" type="text" spellcheck="false" autocomplete="off" data-i18n-placeholder="patternPlaceholder" aria-describedby="patternPreview">
+          <button type="submit" id="patternButton" data-i18n="patternReload" disabled></button>
+        </div>
+        <p id="patternPreview" class="hint" aria-live="polite"></p>
+      </form>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-auto">
+      <h2 id="h-auto"><button type="button" class="toggle" aria-expanded="false" aria-controls="body-auto"><span data-i18n="sectionAuto"></span></button></h2>
+      <div id="body-auto" class="body" hidden>
+      <div class="row">
+        <label for="interval" data-i18n="intervalLabel"></label>
+        <select id="interval"></select>
+      </div>
+      <div id="custom" class="row" hidden>
+        <input id="customValue" type="number" min="1" step="1" value="2" data-i18n-label="customValueLabel">
+        <select id="customUnit" data-i18n-label="customUnitLabel">
+          <option value="1" data-i18n="optionSeconds"></option>
+          <option value="60" data-i18n="optionMinutes" selected></option>
+          <option value="3600" data-i18n="optionHours"></option>
+        </select>
+        <p class="hint" data-i18n="minimumNote"></p>
+      </div>
+      <details>
+        <summary data-i18n="timerOptions"></summary>
+        <label class="check"><input type="checkbox" id="optAudio"><span data-i18n="optAudio"></span></label>
+        <div class="row">
+          <label for="optJitter" data-i18n="optJitter"></label>
+          <input id="optJitter" type="number" min="0" max="300" step="1" value="0" aria-describedby="jitterNote">
+        </div>
+        <p id="jitterNote" class="hint" data-i18n="jitterNote"></p>
+      </details>
+      <div class="pair">
+        <button type="button" id="timerTab" class="primary" data-i18n="timerThisTab"></button>
+        <button type="button" id="timerSite" data-i18n="timerThisSite"></button>
+      </div>
+      <h3 id="h-running" data-i18n="runningTimers"></h3>
+      <ul id="timers" aria-labelledby="h-running"></ul>
+      <p id="noTimers" class="hint" data-i18n="noTimers"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="hint"><span data-i18n="shortcutsTip"></span> <button type="button" id="shortcuts" class="link">chrome://extensions/shortcuts</button></p>
+    <p class="row">
+      <button type="button" id="openOptions" class="link" data-i18n="openSettings"></button>
+      <a id="feedback" target="_blank" rel="noopener noreferrer" data-i18n="sendFeedback"></a>
+    </p>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+/* Shared colours and controls. All text pairs meet WCAG AA in both themes. */
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --surface: #f3f5f8;
+  --text: #1b1d21;
+  --muted: #50555e;
+  --border: #7d838e;
+  --line: #dde1e7;
+  --accent: #0b57d0;
+  --accent-hover: #0947ab;
+  --on-accent: #ffffff;
+  --danger: #a50e0e;
+  --ok: #146c2e;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1d20;
+    --surface: #27292e;
+    --text: #e8eaed;
+    --muted: #b5bac3;
+    --border: #858b95;
+    --line: #3a3d44;
+    --accent: #a8c7fa;
+    --accent-hover: #c5dafc;
+    --on-accent: #06214d;
+    --danger: #f6aea9;
+    --ok: #8fd6a0;
+  }
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 13px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+h1, h2 { margin: 0; font-weight: 600; }
+h1 { font-size: 15px; }
+h2 { font-size: 13px; }
+p { margin: 0; }
+
+button, input, select {
+  font: inherit;
+  color: inherit;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  min-height: 30px;
+  padding: 4px 10px;
+}
+input[type="checkbox"], input[type="radio"] {
+  min-height: 0;
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+button { cursor: pointer; background: var(--surface); }
+button:hover:not(:disabled) { border-color: var(--accent); }
+button:disabled { cursor: not-allowed; opacity: 0.55; }
+button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+button.primary:hover:not(:disabled) { background: var(--accent-hover); border-color: var(--accent-hover); }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+a { color: var(--accent); }
+
+.hint { color: var(--muted); font-size: 12px; }
+.check { display: flex; align-items: center; gap: 8px; }
+.row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

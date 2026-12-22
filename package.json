@@ -1,0 +1,10 @@
+{
+  "name": "hard-reload-all-tabs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "icons": "node scripts/make-icons.js",
+    "package": "node scripts/package.js"
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "extName": {
+    "message": "Hard Reload All Tabs"
+  },
+  "extShortName": {
+    "message": "Reload Tabs"
+  },
+  "extDescription": {
+    "message": "Hard reload every tab, just one site’s tabs, or auto-reload on a timer. Private: no data collected."
+  },
+  "commandReloadWindow": {
+    "message": "Hard reload all tabs in this window"
+  },
+  "commandReloadSite": {
+    "message": "Reload all tabs from this site"
+  },
+  "commandToggleTimer": {
+    "message": "Turn auto-reload on this tab on or off"
+  },
+  "menuReloadWindow": {
+    "message": "Hard reload this window’s tabs"
+  },
+  "menuReloadAll": {
+    "message": "Hard reload all windows"
+  },
+  "menuReloadGroup": {
+    "message": "Hard reload this tab group"
+  },
+  "menuReloadSite": {
+    "message": "Reload all tabs from this site"
+  },
+  "menuAutoReload": {
+    "message": "Auto-reload this tab"
+  },
+  "menuEvery": {
+    "message": "Every $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "menuStop": {
+    "message": "Stop auto-reload"
+  },
+  "unitSeconds": {
+    "message": "$P1$ s",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "unitMinutes": {
+    "message": "$P1$ min",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "unitHours": {
+    "message": "$P1$ h",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "sectionReloadAll": {
+    "message": "Reload all"
+  },
+  "sectionSite": {
+    "message": "This site"
+  },
+  "sectionAuto": {
+    "message": "Auto-reload"
+  },
+  "modeLegend": {
+    "message": "Reload mode"
+  },
+  "modeHard": {
+    "message": "Hard (skip cache)"
+  },
+  "modeNormal": {
+    "message": "Normal"
+  },
+  "scopeWindow": {
+    "message": "Reload this window"
+  },
+  "scopeAll": {
+    "message": "All windows"
+  },
+  "scopeGroup": {
+    "message": "Tab group"
+  },
+  "groupNone": {
+    "message": "The current tab is not in a tab group."
+  },
+  "siteButton": {
+    "message": "Reload all tabs from this site"
+  },
+  "siteButtonNamed": {
+    "message": "Reload all $P1$ tabs",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteMatches": {
+    "message": "Open tabs on this site, subdomains included: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteNeedsAccess": {
+    "message": "Asks for tab access the first time."
+  },
+  "patternLabel": {
+    "message": "Or reload tabs matching a pattern"
+  },
+  "patternPlaceholder": {
+    "message": "*.example.com/*"
+  },
+  "patternReload": {
+    "message": "Reload"
+  },
+  "patternMatches": {
+    "message": "Matching tabs: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewNeedsAccess": {
+    "message": "Press Reload to allow tab access and see matches."
+  },
+  "intervalLabel": {
+    "message": "Every"
+  },
+  "optionCustom": {
+    "message": "Custom…"
+  },
+  "optionSeconds": {
+    "message": "seconds"
+  },
+  "optionMinutes": {
+    "message": "minutes"
+  },
+  "optionHours": {
+    "message": "hours"
+  },
+  "customValueLabel": {
+    "message": "Custom interval amount"
+  },
+  "customUnitLabel": {
+    "message": "Custom interval unit"
+  },
+  "minimumNote": {
+    "message": "30 seconds to 24 hours. Chrome allows nothing more frequent."
+  },
+  "timerOptions": {
+    "message": "Timer options"
+  },
+  "optAudio": {
+    "message": "Skip while the tab plays audio"
+  },
+  "optJitter": {
+    "message": "Random variation, ± seconds"
+  },
+  "jitterNote": {
+    "message": "Never sooner than 30 s after the last one."
+  },
+  "timerThisTab": {
+    "message": "This tab"
+  },
+  "timerThisSite": {
+    "message": "This site"
+  },
+  "runningTimers": {
+    "message": "Timers"
+  },
+  "noTimers": {
+    "message": "No timers yet."
+  },
+  "timerSiteName": {
+    "message": "All $P1$ tabs",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "timerCurrentTab": {
+    "message": "This tab"
+  },
+  "timerOtherTab": {
+    "message": "Another tab"
+  },
+  "timerStarted": {
+    "message": "Auto-reload every $P1$ is on.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "pause": {
+    "message": "Pause"
+  },
+  "resume": {
+    "message": "Resume"
+  },
+  "stop": {
+    "message": "Stop"
+  },
+  "paused": {
+    "message": "Paused"
+  },
+  "pausedLost": {
+    "message": "Paused: tab not found"
+  },
+  "pausedPermission": {
+    "message": "Paused: access removed"
+  },
+  "shortcutsTip": {
+    "message": "Change keyboard shortcuts at"
+  },
+  "openSettings": {
+    "message": "Settings"
+  },
+  "sendFeedback": {
+    "message": "Send feedback"
+  },
+  "working": {
+    "message": "Reloading…"
+  },
+  "busy": {
+    "message": "A reload is already running."
+  },
+  "resultSummary": {
+    "message": "$P1$ reloaded, $P2$ skipped",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorNoSite": {
+    "message": "This page is not a website, so it has no site to reload."
+  },
+  "errorBadPattern": {
+    "message": "Not a valid pattern. Try *.example.com/*"
+  },
+  "errorInterval": {
+    "message": "Choose an interval from 30 seconds to 24 hours."
+  },
+  "errorTabGone": {
+    "message": "That tab is no longer open."
+  },
+  "errorGeneric": {
+    "message": "Something went wrong. Please try again."
+  },
+  "permTabsTitle": {
+    "message": "Allow access to tab addresses?"
+  },
+  "permTabsText": {
+    "message": "To find the tabs that belong to a site, the extension needs to read the addresses of your open tabs. Chrome calls this “Read your browsing history”. Addresses stay on your computer and are never sent anywhere."
+  },
+  "permTabsName": {
+    "message": "Tab addresses (site features)"
+  },
+  "permAllow": {
+    "message": "Allow"
+  },
+  "permCancel": {
+    "message": "Not now"
+  },
+  "permDenied": {
+    "message": "Access was not granted, so nothing changed."
+  },
+  "permGranted": {
+    "message": "Done."
+  },
+  "granted": {
+    "message": "allowed"
+  },
+  "notGranted": {
+    "message": "not allowed"
+  },
+  "removeAccess": {
+    "message": "Remove"
+  },
+  "optionsTitle": {
+    "message": "Hard Reload All Tabs: Settings"
+  },
+  "optionsSkip": {
+    "message": "Which tabs to leave alone"
+  },
+  "skipPinned": {
+    "message": "Skip pinned tabs"
+  },
+  "skipAudio": {
+    "message": "Skip tabs playing audio"
+  },
+  "skipDiscarded": {
+    "message": "Skip discarded or sleeping tabs"
+  },
+  "skipActive": {
+    "message": "Skip the active tab"
+  },
+  "optionsTiming": {
+    "message": "Timing"
+  },
+  "delayLabel": {
+    "message": "Delay between reloads (ms)"
+  },
+  "delayNote": {
+    "message": "0 to 2000. A short delay helps if you keep 50 or more tabs open."
+  },
+  "defaultIntervalLabel": {
+    "message": "Default auto-reload interval (seconds)"
+  },
+  "optionsBackup": {
+    "message": "Backup"
+  },
+  "backupNote": {
+    "message": "Saves settings and timers to a JSON file. The file can contain website addresses."
+  },
+  "exportButton": {
+    "message": "Export"
+  },
+  "importButton": {
+    "message": "Import"
+  },
+  "importConfirm": {
+    "message": "Importing replaces your current settings and timers. Continue?"
+  },
+  "exported": {
+    "message": "Backup saved."
+  },
+  "exportedPartial": {
+    "message": "Backup saved. Tab timers left out because their address is unknown: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "imported": {
+    "message": "Imported. Timers: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "importedNeedsAccess": {
+    "message": "Imported and paused. Allow tab access below, then press Resume in the popup. Timers: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "importInvalid": {
+    "message": "That file is not a valid backup."
+  },
+  "optionsPermissions": {
+    "message": "Optional access"
+  },
+  "saved": {
+    "message": "Saved."
+  },
+  "runProgress": {
+    "message": "Reloading $P1$ of $P2$…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "runStarted": {
+    "message": "Reload started. Tabs: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  }
+}

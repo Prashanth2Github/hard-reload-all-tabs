@@ -1,0 +1,20 @@
+# Build output
+dist/
+node_modules/
+*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Local secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Internal review notes
+REVIEW.md
