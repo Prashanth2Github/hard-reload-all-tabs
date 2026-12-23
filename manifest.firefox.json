@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "short_name": "__MSG_extShortName__",
+  "description": "__MSG_extDescription__",
+  "version": "1.0.0",
+  "default_locale": "en",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "__MSG_extName__",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "background": {
+    "scripts": ["firefox-compat.js", "background.js"],
+    "type": "module"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "hard-reload-all-tabs@prashanth2github.github.io",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"
+  },
+  "permissions": ["storage", "alarms", "contextMenus"],
+  "optional_permissions": ["tabs"],
+  "commands": {
+    "reload-window": {
+      "suggested_key": { "default": "Alt+Shift+R" },
+      "description": "__MSG_commandReloadWindow__"
+    },
+    "reload-site": {
+      "suggested_key": { "default": "Alt+Shift+W" },
+      "description": "__MSG_commandReloadSite__"
+    },
+    "toggle-timer": {
+      "suggested_key": { "default": "Alt+Shift+A" },
+      "description": "__MSG_commandToggleTimer__"
+    }
+  }
+}

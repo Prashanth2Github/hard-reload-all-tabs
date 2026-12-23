@@ -1,6 +1,6 @@
 # Manual test checklist
 
-Load the extension unpacked (see README). Keep the service worker console open and check it shows no errors. A quick way to see a hard reload: DevTools > Network on a tab, and look for the `Cache-Control: no-cache` request header.
+Load the extension unpacked (see README; run `npm run dev` first). The lists below are for Chrome and Edge; Firefox has its own section at the end. Keep the service worker console open and check it shows no errors. A quick way to see a hard reload: DevTools > Network on a tab, and look for the `Cache-Control: no-cache` request header.
 
 ## Reload all
 - [ ] 1 tab: "Reload this window" reloads it and reports "1 reloaded, 0 skipped".
@@ -58,3 +58,20 @@ Load the extension unpacked (see README). Keep the service worker console open a
 - [ ] Light and dark mode. Tab through the popup: focus is always visible, Space/Enter work.
 - [ ] Screen reader reads labels and the result message.
 - [ ] Icons are clear in the toolbar and on `chrome://extensions`.
+
+## Firefox
+
+Load the Firefox zip as a temporary add-on (see README), pin the button, and keep **Inspect** open to watch for errors. Run the lists above too, reading "Chrome" as "Firefox" and Alt+Shift+S as Alt+Shift+W.
+
+- [ ] With a real keyboard: Alt+Shift+R, Alt+Shift+W and Alt+Shift+A work, with a web page focused and with the address bar focused.
+- [ ] "Reload this site": explanation, Firefox's prompt, Allow, only that site reloads. Repeat and deny: nothing changes.
+- [ ] 1 min tab timer: the badge counts down, the tab reloads, and Stop clears the badge.
+- [ ] Start a 5 min timer, switch to another tab and wait: it still reloads.
+- [ ] The popup link reads "about:addons" and opens Manage Extension Shortcuts.
+- [ ] Right-click a web page: the menu items are there and work.
+- [ ] Every popup section fits without scrolling. Also open the popup from the extensions (puzzle-piece) menu, unpinned.
+- [ ] Sleeping (unloaded) tab: skipped by default (`about:unloads` unloads one).
+- [ ] Tab playing audio is skipped. A PDF, `about:addons` and `about:config` open: the run finishes and the counts add up.
+- [ ] Private window, with "Run in Private Windows" on: its tabs reload.
+- [ ] Restart (needs a signed build, because temporary add-ons are removed on exit): timers return after reopening, as in the restart list above.
+- [ ] Settings dark mode, and a screen reader on the popup.

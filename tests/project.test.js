@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = (path) => readFileSync(root + path, 'utf8');
-const manifest = JSON.parse(read('manifest.json'));
+const manifest = JSON.parse(read('manifest.chrome.json'));
 const messages = JSON.parse(read('_locales/en/messages.json'));
 
 const pages = readdirSync(root).filter((f) => f.endsWith('.html'));
@@ -44,7 +44,7 @@ test('every message key that is used is defined', () => {
     for (const [, key] of read(file).matchAll(/\b(?:t|msg)\('(\w+)'/g)) used.add(key);
     for (const [, key] of read(file).matchAll(/(?<!\$\()'((?:error|paused|perm|unit)[A-Z]\w*)'/g)) used.add(key);
   }
-  for (const [, key] of read('manifest.json').matchAll(/__MSG_(\w+)__/g)) used.add(key);
+  for (const [, key] of read('manifest.chrome.json').matchAll(/__MSG_(\w+)__/g)) used.add(key);
   assert.deepEqual([...used].filter((key) => !messages[key]), []);
 });
 

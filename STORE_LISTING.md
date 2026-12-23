@@ -91,8 +91,8 @@ Blue background (#0b57d0), the icon large on the left, and on the right three sh
 
 1. **Developer account.** Sign in at https://chrome.google.com/webstore/devconsole, accept the agreement and pay the one-time US$5 registration fee. Turn on 2-Step Verification, verify your contact email and answer the trader/non-trader question.
 2. **Prepare.** The privacy policy is served from `docs/privacy.md` by GitHub Pages. When you change `PRIVACY.md`, make the same change there and push.
-3. **Package.** `node --test`, then `node scripts/package.js`.
-4. **Upload.** In the dashboard choose **New item** and upload the zip from `dist/`.
+3. **Package.** `node --test`, then `node scripts/package.js`. Chrome and Edge use `dist/hard-reload-all-tabs-chrome-<version>.zip`.
+4. **Upload.** In the dashboard choose **New item** and upload the Chrome zip from `dist/`.
 5. **Store listing tab.** Paste the full description, choose category and language, upload the 128 px icon, screenshots and promo tile, and add the support URL above.
 6. **Privacy practices tab.** Paste the single purpose and justifications, answer remote code "No", fill in data usage and the privacy policy URL.
 7. **Distribution tab.** Free, public, all regions.
@@ -100,7 +100,29 @@ Blue background (#0b57d0), the icon large on the left, and on the right three sh
 
 ### Shipping an update
 
-1. Raise `version` in `manifest.json` (for example 1.0.1) and add a CHANGELOG entry.
+1. Raise `version` in both `manifest.chrome.json` and `manifest.firefox.json` (for example 1.0.1) and add a CHANGELOG entry.
 2. Test, then package.
 3. In the dashboard open the item, go to **Package**, choose **Upload new package**, then **Submit for review**.
 4. Users update automatically. Adding a new *required* permission disables the extension for users until they accept it, so add new permissions as optional.
+
+## Microsoft Edge Add-ons
+
+- Register at Partner Center (https://partner.microsoft.com/dashboard/microsoftedge). There is no registration fee.
+- Upload the **Chrome** zip. No changes are needed for Edge.
+- Reuse the description, single purpose, permission reasons, data-usage answers, privacy policy URL and support URL above. Say "Edge" where the text says "Chrome".
+- Test the zip in Edge first, including the shortcuts and the shortcuts link in the popup.
+
+## Firefox Add-ons (addons.mozilla.org)
+
+- Sign in at https://addons.mozilla.org/developers/ and submit the **Firefox** zip, listed on the site, for desktop Firefox only.
+- Add-on ID: `hard-reload-all-tabs@prashanth2github.github.io` (from `manifest.firefox.json`). It cannot change after the first submission.
+- Data collection: the manifest declares `none`.
+- Source code: the package is not minified or bundled. The packaging script renames the manifest and adds one script tag to `popup.html`. If the form or a reviewer asks for sources, give the repository link and `node scripts/package.js`.
+- Summary (250 characters maximum): the short description above.
+- Description: the full description above with these changes: "Ctrl+Shift+R" stays, "when Chrome restarts" becomes "when Firefox restarts".
+- Category: **Tabs**. License: MIT.
+- Screenshots: take them in Firefox.
+
+Notes for the reviewer:
+
+> No account needed. "Reload this site" and URL patterns ask for the optional "tabs" permission on first use. No host permissions, no content scripts, no network requests. firefox-compat.js adapts two calls that behave differently in Firefox.

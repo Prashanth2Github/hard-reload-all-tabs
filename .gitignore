@@ -2,6 +2,8 @@
 dist/
 node_modules/
 *.zip
+# Written by "npm run dev" for loading unpacked
+/manifest.json
 
 # Operating system files
 .DS_Store

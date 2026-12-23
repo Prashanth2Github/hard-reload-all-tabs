@@ -5,6 +5,7 @@
   "scripts": {
     "test": "node --test",
     "icons": "node scripts/make-icons.js",
-    "package": "node scripts/package.js"
+    "package": "node scripts/package.js",
+    "dev": "node scripts/package.js --dev"
   }
 }
