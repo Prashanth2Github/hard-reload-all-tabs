@@ -4,7 +4,7 @@ title: Privacy Policy for Hard Reload All Tabs
 
 # Privacy Policy for Hard Reload All Tabs
 
-Last updated: 22 December 2026
+Last updated: 23 December 2026
 
 Hard Reload All Tabs does not collect, sell or share any user data. It has no servers, analytics, advertising or tracking, and it makes no network requests of its own.
 
@@ -18,7 +18,7 @@ Apart from the run progress, this is kept in Chrome's local extension storage. S
 
 ## Settings and Chrome sync
 
-Your settings (the skip options, delay and default interval) are saved with `chrome.storage.sync`. If Chrome sync is on, Google syncs them between your devices under your Google account. They contain no addresses or browsing data.
+Your settings (the skip options, delay and default interval) are saved with `chrome.storage.sync`. If Chrome sync is on, Google syncs them between your devices under your Google account. In Firefox, if sync is on for add-ons, Mozilla syncs them through your Mozilla account instead. They contain no addresses or browsing data.
 
 ## Optional access
 
